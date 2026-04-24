@@ -1,0 +1,1 @@
+enum TaskType { none, todo }
